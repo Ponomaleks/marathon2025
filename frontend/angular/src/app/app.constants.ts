@@ -64,3 +64,5 @@ export const MAX_BUDGET = 100000;
 export const MIN_USERS_NUMBER = 3;
 
 export const FADE_IN_ANIMATION_DURATION_MS = 500;
+
+export const MAX_PARTICIPANTS_NUMBER = 30;

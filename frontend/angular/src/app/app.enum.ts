@@ -1,3 +1,5 @@
+import { MAX_PARTICIPANTS_NUMBER } from './app.constants';
+
 export const enum Path {
   Home = 'home',
   Success = 'success',
@@ -216,7 +218,7 @@ export const enum FormSubtitle {
 }
 
 export const enum PageSubtitle {
-  Success = 'Share the link below with up to 20 friends to invite them — and don’t lose your personal link! Let the festive magic begin!',
+  Success = `Share the link below with up to ${MAX_PARTICIPANTS_NUMBER} friends to invite them — and don’t lose your personal link! Let the festive magic begin!`,
   WelcomeJoin = `You've been invited to a cozy holiday gift exchange!\nGet ready to surprise and be surprised!`,
   SuccessJoin = 'Your holiday adventure is about to begin! Thank you for joining the Secret Nick room.',
 }

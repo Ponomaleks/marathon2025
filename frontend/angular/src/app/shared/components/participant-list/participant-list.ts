@@ -2,6 +2,7 @@ import { Component, computed, HostBinding, input } from '@angular/core';
 import { User } from '../../../app.models';
 import { ParticipantCard } from '../participant-card/participant-card';
 import { toTimestamp } from '../../../utils/times';
+import { MAX_PARTICIPANTS_NUMBER } from '../../../app.constants';
 
 @Component({
   selector: 'app-participant-list',
@@ -11,7 +12,7 @@ import { toTimestamp } from '../../../utils/times';
 })
 export class ParticipantList {
   public readonly participants = input<User[]>([]);
-  public readonly maxParticipants = input<number>(20);
+  public readonly maxParticipants = input<number>(MAX_PARTICIPANTS_NUMBER);
   public readonly isAdmin = input<boolean>(false);
   public readonly userCode = input<string>('');
 
