@@ -115,13 +115,16 @@ export class Room implements OnInit {
   }
 
   public onReadDetails(): void {
+    const gifteeId = this.#userService.currentUser()?.giftToUserId || 0;
+    const gifteeUser = this.users().find((user) => user.id === gifteeId);
+
     this.#modalService.openWithResult(
       GifteeInfoModal,
       {
-        personalInfo: getPersonalInfo(this.currentUser()),
+        personalInfo: getPersonalInfo(gifteeUser),
         wishListInfo: {
-          interests: this.currentUser()?.interests || '',
-          wishList: this.currentUser()?.wishList || [],
+          interests: gifteeUser?.interests || '',
+          wishList: gifteeUser?.wishList || [],
         },
       },
       {
